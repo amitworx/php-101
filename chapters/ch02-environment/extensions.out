@@ -1,0 +1,4 @@
+ready   mbstring (text in every language)
+ready   intl (sorting and formatting for each country)
+ready   pdo_sqlite (a small database in one file)
+ready   sodium (encryption)

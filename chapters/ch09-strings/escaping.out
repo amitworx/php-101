@@ -1,0 +1,2 @@
+<p><script>alert("Gotcha")</script> Nice shop!</p>
+<p>&lt;script&gt;alert(&quot;Gotcha&quot;)&lt;/script&gt; Nice shop!</p>

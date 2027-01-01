@@ -1,0 +1,21 @@
+# The databases used from Chapter 48 onwards. Start them with: docker compose up -d --wait
+name: php101
+services:
+  postgres:
+    image: postgres:17
+    ports: ["127.0.0.1:5491:5432"]
+    environment:
+      POSTGRES_USER: book
+      POSTGRES_PASSWORD: book
+      POSTGRES_DB: shop
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U book -d shop"]
+      interval: 2s
+      retries: 30
+  redis:
+    image: redis:8
+    ports: ["127.0.0.1:6391:6379"]
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 2s
+      retries: 30

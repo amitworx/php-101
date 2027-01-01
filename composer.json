@@ -1,0 +1,53 @@
+{
+    "name": "amitworx/php-101",
+    "description": "Code examples for the book Modern PHP: From Beginner to Advanced",
+    "type": "project",
+    "license": "MIT",
+    "require": {
+        "php": ">=8.4.1",
+        "ext-intl": "*",
+        "ext-mbstring": "*",
+        "ext-pdo_sqlite": "*",
+        "ext-sodium": "*",
+        "amphp/amp": "^3.1",
+        "doctrine/orm": "^3.8",
+        "guzzlehttp/guzzle": "^8.9",
+        "illuminate/database": "^13.50",
+        "illuminate/view": "^13.50",
+        "monolog/monolog": "^3.14",
+        "nyholm/psr7": "^1.8",
+        "nyholm/psr7-server": "^1.1",
+        "php-di/php-di": "^7.1",
+        "predis/predis": "^3.9",
+        "revolt/event-loop": "^1.1",
+        "slim/slim": "^4.16",
+        "symfony/cache": "^8.2",
+        "symfony/console": "^8.2",
+        "symfony/event-dispatcher": "^8.2",
+        "symfony/messenger": "^8.2",
+        "twig/twig": "^3.32",
+        "webonyx/graphql-php": "^15.54"
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Book\\Tests\\": "tests/"
+        },
+        "classmap": ["tools/ListingRunner.php"]
+    },
+    "scripts": {
+        "test": "phpunit",
+        "listings": "@php tools/listings.php check"
+    },
+    "config": {
+        "platform": { "php": "8.4.1" },
+        "sort-packages": true,
+        "allow-plugins": { "pestphp/pest-plugin": false }
+    },
+    "require-dev": {
+        "friendsofphp/php-cs-fixer": "^3.95",
+        "phpstan/phpstan": "^2.4",
+        "phpunit/phpunit": "^13.5",
+        "rector/rector": "^2.9",
+        "squizlabs/php_codesniffer": "^4.0"
+    }
+}

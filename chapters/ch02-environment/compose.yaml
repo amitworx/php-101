@@ -1,0 +1,12 @@
+services:
+  web:
+    image: php:8.6-cli
+    working_dir: /app
+    volumes: [".:/app"]
+    ports: ["8000:8000"]
+    command: php -S 0.0.0.0:8000
+
+  database:
+    image: postgres:17
+    environment:
+      POSTGRES_PASSWORD: only-for-my-laptop

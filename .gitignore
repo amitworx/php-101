@@ -1,0 +1,9 @@
+/vendor/
+/apps/
+.phpunit.cache/
+.phpunit.result.cache
+.php-cs-fixer.cache
+*.sqlite
+*.log
+var/
+out_*

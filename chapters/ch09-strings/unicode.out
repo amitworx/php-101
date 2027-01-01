@@ -1,0 +1,4 @@
+Jose: strlen 4, mb_strlen 4, grapheme_strlen 4
+José: strlen 5, mb_strlen 4, grapheme_strlen 4
+नमस्ते: strlen 18, mb_strlen 6, grapheme_strlen 3
+👩‍🍳: strlen 11, mb_strlen 3, grapheme_strlen 1

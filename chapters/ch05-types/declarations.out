@@ -1,0 +1,7 @@
+14850
+
+Fatal error: Uncaught TypeError: totalInPaise(): Argument #1 ($pricePaise) must be of type int, string given, called in declarations.php on line 11 and defined in declarations.php:5
+Stack trace:
+#0 declarations.php(11): totalInPaise()
+#1 {main}
+  thrown in declarations.php on line 5

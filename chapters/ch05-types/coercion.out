@@ -1,0 +1,6 @@
+int(8)
+float(5)
+string(8) "7 dwarfs"
+
+Warning: A non-numeric value encountered in coercion.php on line 6
+int(8)
