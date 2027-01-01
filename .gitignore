@@ -7,3 +7,5 @@ vendor/
 *.log
 var/
 out_*
+.env
+.env.local

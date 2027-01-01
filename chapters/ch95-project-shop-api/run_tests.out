@@ -15,4 +15,16 @@ Shop Api (Shop\Tests\ShopApi)
  ✔ Refuses nonsense with data set #3
  ✔ Refuses nonsense with data set #4
 
-OK (15 tests, 33 assertions)
+Stripe (Shop\Tests\Stripe)
+ ✔ Asks for a payment page
+ ✔ Refuses a live key
+ ✔ If stripe is busy the customer may try again
+ ✔ Our own mistakes are not shown to the customer
+ ✔ Knows genuine webhooks
+ ✔ Translates the events with data set #0
+ ✔ Translates the events with data set #1
+ ✔ Translates the events with data set #2
+ ✔ Translates the events with data set #3
+ ✔ Translates the events with data set #4
+
+OK (25 tests, 54 assertions)
