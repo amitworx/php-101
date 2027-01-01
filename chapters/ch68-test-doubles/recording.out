@@ -1,0 +1,4 @@
+asha@example.com: Thank you! Receipt R-1
+ben@example.com: Your card was refused
+cleo@example.com: Thank you! Receipt R-2
+{"R-1":500,"R-2":700}

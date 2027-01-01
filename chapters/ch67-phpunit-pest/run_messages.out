@@ -1,0 +1,24 @@
+Messages
+ ✘ Vague
+   │
+   │ Failed asserting that false is true.
+   │
+   │ chapters/ch67-phpunit-pest/tests/MessagesTest.php:11
+   │
+ ✘ Precise
+   │
+   │ Failed asserting that two arrays are identical.
+   │ --- Expected
+   │ +++ Actual
+   │ @@ @@
+   │  Array &0 [
+   │      0 => 'tea',
+   │ -    1 => 'sugar',
+   │ +    1 => 'milk',
+   │  ]
+   │
+   │ chapters/ch67-phpunit-pest/tests/MessagesTest.php:16
+   │
+
+FAILURES!
+Tests: 2, Assertions: 2, Failures: 2.

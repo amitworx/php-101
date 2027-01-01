@@ -1,0 +1,9 @@
+Basket
+ ✔ A new basket is empty
+ ✔ The same product twice is one line
+ ✔ Large orders get ten percent off with data set "just below the limit"
+ ✔ Large orders get ten percent off with data set "exactly the limit"
+ ✔ Large orders get ten percent off with data set "well above"
+ ✔ Zero pieces are refused
+
+OK (6 tests, 9 assertions)

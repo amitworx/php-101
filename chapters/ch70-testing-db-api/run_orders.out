@@ -1,0 +1,6 @@
+Sql Orders
+ ✔ Adds only own open orders
+ ✔ Closes only once
+ ✔ Starts empty
+
+OK (3 tests, 4 assertions)

@@ -1,0 +1,10 @@
+Brittle
+ ✘ Brittle
+   │
+   │ PriceList::priceOf() was expected to be invoked 3 times but was invoked 2 times.
+
+   │
+ ✔ Robust
+
+FAILURES!
+Tests: 2, Assertions: 3, Failures: 1.

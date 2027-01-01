@@ -1,0 +1,13 @@
+In Memory Orders
+ ✔ Knows the open total
+ ✔ Closed orders no longer count
+ ✔ Unknown orders cant be closed
+
+OK (3 tests, 5 assertions)
+
+Database Orders
+ ✔ Knows the open total
+ ✔ Closed orders no longer count
+ ✔ Unknown orders cant be closed
+
+OK (3 tests, 5 assertions)

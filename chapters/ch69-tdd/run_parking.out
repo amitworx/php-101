@@ -1,0 +1,13 @@
+Parking
+ ✔ Fee with data set "20 minutes are free"
+ ✔ Fee with data set "30 minutes are free"
+ ✔ Fee with data set "31 minutes"
+ ✔ Fee with data set "exactly one hour"
+ ✔ Fee with data set "one minute more"
+ ✔ Fee with data set "10 hours reach the limit"
+ ✔ Fee with data set "exactly one day"
+ ✔ Fee with data set "a day and an hour"
+ ✔ Fee with data set "a day and ten minutes"
+ ✔ Negative times are refused
+
+OK (10 tests, 10 assertions)

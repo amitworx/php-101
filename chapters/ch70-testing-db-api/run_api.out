@@ -1,0 +1,12 @@
+Order Api
+ ✔ Shows an order as json
+ ✔ Access with data set "nobody GET gives 401"
+ ✔ Access with data set "asha GET gives 200"
+ ✔ Access with data set "ben GET gives 404"
+ ✔ Access with data set "admin GET gives 200"
+ ✔ Access with data set "nobody DELETE gives 401"
+ ✔ Access with data set "asha DELETE gives 403"
+ ✔ Access with data set "ben DELETE gives 404"
+ ✔ Access with data set "admin DELETE gives 204"
+
+OK (9 tests, 11 assertions)
