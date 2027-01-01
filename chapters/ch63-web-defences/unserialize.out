@@ -1,0 +1,6 @@
+Unsafe:
+  (would delete /etc/shop.db)
+With a list of allowed classes:
+  __PHP_Incomplete_Class
+JSON:
+  array

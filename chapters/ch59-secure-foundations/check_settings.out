@@ -1,0 +1,7 @@
+CHANGE  display_errors            Off
+CHANGE  log_errors                On
+CHANGE  expose_php                Off
+CHANGE  session.cookie_secure     On
+ok      session.cookie_httponly   On
+ok      session.use_strict_mode   On
+ok      allow_url_include         Off

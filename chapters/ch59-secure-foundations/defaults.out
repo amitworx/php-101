@@ -1,0 +1,3 @@
+/         visitor: yes  customer: yes
+/orders   visitor: no   customer: yes
+/reports  visitor: no   customer: no

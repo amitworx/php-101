@@ -1,0 +1,6 @@
+paths.php                       yes: paths.php
+../ch63-web-defences/csp.php    yes: csp.php
+../../composer.json             no
+csp.php\000.jpg                 no
+missing.txt                     no
+.                               no

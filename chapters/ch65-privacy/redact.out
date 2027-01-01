@@ -1,0 +1,2 @@
+INFO: Order by [email] {"order":17,"card_number":"[hidden]"}
+WARNING: Payment failed {"request":{"token":"[hidden]","note":"my card [number] was refused"}}
