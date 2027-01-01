@@ -1,0 +1,8 @@
+12:00:00 receipt, attempt 1: Mail server is down -> next try at 12:00:10
+12:00:00 picture, attempt 1: cat.jpg is broken -> next try at 12:00:10
+12:00:10 receipt, attempt 2: Mail server is down -> next try at 12:01:10
+12:00:10 picture, attempt 2: cat.jpg is broken -> next try at 12:01:10
+12:01:10 receipt, attempt 3: done
+12:01:10 picture, attempt 3: cat.jpg is broken -> next try at 12:07:10
+12:07:10 picture, attempt 4: cat.jpg is broken -> dead
+Dead: picture (cat.jpg is broken)

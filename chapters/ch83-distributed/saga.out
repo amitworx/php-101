@@ -1,0 +1,11 @@
+First order:
+  reserve stock: ok
+  charge the card: ok
+  book the courier: ok
+Second order:
+  reserve stock: ok
+  charge the card: ok
+  book the courier: no courier today
+  undo "charge the card"
+  undo "reserve stock"
+Stock: 5, paid: 0

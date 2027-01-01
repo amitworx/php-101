@@ -1,0 +1,6 @@
+Order 1 saved
+Order 2 refused
+Order 3 saved
+  to the queue: OrderPlaced {"order": 1}
+  to the queue: OrderPlaced {"order": 3}
+Left in the outbox: 0

@@ -1,0 +1,3 @@
+{"service":"shop","trace":"5a76f94e...","span":"96792c9549d3f1d6"}
+{"service":"billing","trace":"5a76f94e...","span":"4072801e733829fb"}
+{"service":"mail","trace":"5a76f94e...","span":"1803547eec04a9fd"}

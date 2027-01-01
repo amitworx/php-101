@@ -1,0 +1,5 @@
+Domain/Loan.php: fine
+Application/ReturnBook.php: fine
+Application/ports.php: fine
+Infrastructure/adapters.php: fine
+A bad example: PDO, Library\Infrastructure\SqlLoans

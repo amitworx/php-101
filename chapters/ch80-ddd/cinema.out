@@ -1,0 +1,9 @@
+ok   Asha holds C7 and C8
+no   Ben wants C8 and C9: Seat C8 is already taken.
+ok   Ben waits and tries again
+no   Asha pays too late: You are not holding any seats.
+ok   Ben pays
+no   Ben wants five more: At most 6 seats per visitor.
+no   Somebody wants Z99: There is no seat Z99.
+Free seats: 94
+[{"showing":"S-1","visitor":"ben","seats":["C8","C9"]}]
