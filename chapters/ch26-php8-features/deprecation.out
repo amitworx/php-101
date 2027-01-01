@@ -1,0 +1,2 @@
+Deprecated: greet(): Implicitly marking parameter $name as nullable is deprecated, the explicit nullable type must be used instead in deprecation.php on line 6
+Hello you

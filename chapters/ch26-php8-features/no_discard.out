@@ -1,0 +1,2 @@
+Warning: The return value of method Price::plus() should either be used or intentionally ignored by casting it as (void), a Price never changes, so use the new one in no_discard.php on line 18
+100

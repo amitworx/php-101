@@ -1,0 +1,5 @@
+Point Object
+(
+    [x:Point:private] => 3
+    [y:Point:private] => 4
+)

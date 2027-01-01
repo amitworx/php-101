@@ -1,0 +1,5 @@
+Newsletter is final
+- $sender: string, required
+- $batchSize: int, 50
+- __construct()
+- send()

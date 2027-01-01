@@ -1,0 +1,6 @@
+500
+
+Fatal error: Uncaught Error: Cannot access private property Account::$balance in visibility.php:32
+Stack trace:
+#0 {main}
+  thrown in visibility.php on line 32

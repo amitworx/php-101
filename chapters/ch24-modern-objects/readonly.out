@@ -1,0 +1,2 @@
+INV-007
+Cannot modify readonly property Invoice::$total

@@ -1,0 +1,3 @@
+Fatal error: Declaration of PickyFeeder::feed(Cat $cat): void must be compatible with Feeder::feed(Animal $animal): void in narrower.php on line 16
+Stack trace:
+#0 {main}

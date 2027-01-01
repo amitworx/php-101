@@ -1,0 +1,3 @@
+Fatal error: StudentTicket::prize() has #[\Override] attribute, but no matching parent method exists in override.php on line 17
+Stack trace:
+#0 {main}
