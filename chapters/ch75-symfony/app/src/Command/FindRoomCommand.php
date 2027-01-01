@@ -22,7 +22,7 @@ final readonly class FindRoomCommand
         #[Argument('How many people are coming?')] int $people,
         #[Option('Do you need a screen?')] bool $screen = false,
     ): int {
-        $room = array_first($this->finder->find(new Wish($people, $screen)));
+        $room = array_values($this->finder->find(new Wish($people, $screen)))[0] ?? null;
         if ($room === null) {
             $io->error('There is no room like that.');
 

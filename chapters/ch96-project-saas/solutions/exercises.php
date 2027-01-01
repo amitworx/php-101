@@ -22,7 +22,7 @@ $membership = new Membership($pdo);
 assert($membership->role(1, 10) === 'owner' && $membership->role(2, 10) === 'guest' && $membership->role(1, 11) === null);
 
 // 2. The number belongs in the enum: Plan::requestsPerMinute(). Count in Redis with the key "rate.{tenant}.{minute}",
-//    INCR and EXPIRE, as in Chapter 62.
+//    INCR and EXPIRE, as in Chapter 52.
 
 // 3. Ask the database which tables have a tenant_id, and compare that with the list in the export.
 /**
