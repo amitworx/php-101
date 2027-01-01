@@ -1,0 +1,5 @@
+t=1000,v1=0c0d374a0d2e4d6bedc6...
+genuine: accepted
+changed: The signature is wrong.
+recorded: The message is too old.
+without: The signature header is missing or broken.

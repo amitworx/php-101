@@ -1,0 +1,5 @@
+{"iss":"https:\/\/login.example.com","aud":"https:\/\/api.example.com","sub":"user-7","iat":1000,"exp":1900,"scope":"orders:read"}
+
+user-7
+NULL
+NULL

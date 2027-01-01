@@ -1,0 +1,23 @@
+400 {
+    "type": "https://api.example.com/problems/invalid-json",
+    "title": "The body is not valid JSON.",
+    "status": 400
+}
+422 {
+    "type": "https://api.example.com/problems/validation",
+    "title": "Some values are not valid.",
+    "status": 422,
+    "errors": [
+        {
+            "pointer": "#/lines",
+            "detail": "must be a list with 1 to 50 entries"
+        }
+    ]
+}
+500 {
+    "type": "https://api.example.com/problems/internal",
+    "title": "Something went wrong on our side.",
+    "status": 500,
+    "detail": "Please mention req-8f3a.",
+    "request_id": "req-8f3a"
+}

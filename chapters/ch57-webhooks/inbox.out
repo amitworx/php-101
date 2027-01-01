@@ -1,0 +1,7 @@
+Delivery 1
+  handling evt_1
+Delivery 2
+  seen before
+Delivery 3
+  seen before
+{"id":"17","status":"paid","points":10}

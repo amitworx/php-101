@@ -1,0 +1,26 @@
+HTTP/1.1 200 OK
+Content-Type: application/json
+
+{"id":2,"title":"The Night Train","price":420}
+
+
+HTTP/1.1 404 Not Found
+Content-Type: application/json
+
+{"error":"There is no such book."}
+
+
+HTTP/1.1 200 OK
+Content-Type: application/json
+
+{"id":2,"title":"The Night Train","price":350}
+
+
+HTTP/1.1 405 Method Not Allowed
+Allow: GET, PATCH, DELETE
+Content-Type: application/json
+
+{"error":"This method is not allowed here."}
+
+
+204, then 404

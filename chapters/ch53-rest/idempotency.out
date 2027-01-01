@@ -1,0 +1,4 @@
+201 {"id":6,"title":"Green Door","price":275} /v1/books/6
+201 {"id":6,"title":"Green Door","price":275} a replay: true
+422 {"error":"This key was already used for a different request."}
+6 books

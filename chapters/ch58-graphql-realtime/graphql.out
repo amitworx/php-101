@@ -1,0 +1,10 @@
+{"orders":[{"total":799},{"total":4500}]}
+  database: orders, at most 2
+{"orders":[{"id":"11","customer":{"name":"Asha","email":"asha@example.com"}},{"id":"12","customer":{"name":"Ben","email":"ben@example.com"}},{"id":"13","customer":{"name":"Asha","email":"asha@example.com"}}]}
+  database: orders, at most 10 | customers 1, 2
+{"orders":[{"id":"11","customer":{"name":"Asha"}},{"id":"13","customer":{"name":"Asha"}}]}
+  database: orders, at most 10 | customers 1
+"Please log in."
+  database: nothing
+"Cannot query field \"secret\" on type \"Order\"."
+  database: nothing

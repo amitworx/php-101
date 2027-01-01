@@ -1,0 +1,16 @@
+id: 1
+event: status
+data: {"status":"packed"}
+
+id: 2
+event: status
+data: {"status":"on its way"}
+
+id: 3
+event: status
+data: {"status":"delivered"}
+
+--- after a break, starting from event 2 ---
+id: 3
+event: status
+data: {"status":"delivered"}

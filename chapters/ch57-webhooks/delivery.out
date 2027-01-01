@@ -1,0 +1,4 @@
+0 s: pending, 1 tries, next at 60 s
+30 s: pending, 1 tries, next at 60 s
+60 s: pending, 2 tries, next at 360 s
+360 s: delivered, 3 tries, next at 360 s
