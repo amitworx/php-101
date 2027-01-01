@@ -1,0 +1,2 @@
+shop.INFO: Order placed {"id":17,"total":1099}
+shop.WARNING: Stock is low {"product":"Lamp","left":2}

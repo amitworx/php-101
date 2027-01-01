@@ -1,0 +1,9 @@
+/vendor/
+/.env
+/auth.json
+/var/cache/
+/var/log/
+/.phpunit.cache/
+/.php-cs-fixer.cache
+.idea/
+.DS_Store

@@ -1,0 +1,8 @@
+Next version: major
+
+### Added
+- Discount codes can have an end date
+- Remove the old CSV export (BREAKING)
+
+### Fixed
+- Round the tax per line

@@ -1,0 +1,7 @@
+No price for "Lamp".
+
+#0 trace.php(21): PriceList->priceOf()
+#1 [internal function]: Checkout->{closure:Checkout::total():21}()
+#2 trace.php(21): array_map()
+#3 trace.php(26): Checkout->total()
+#4 {main}
