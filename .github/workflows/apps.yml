@@ -1,0 +1,38 @@
+name: Framework apps
+
+on:
+  push:
+    branches: [main]
+    paths: ['chapters/ch7[3-8]*/**', 'chapters/ch97*/**', 'tools/make_app.php', 'tools/wordpress*', '.github/workflows/apps.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  framework:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        app: [laravel, symfony]
+    steps:
+      - uses: actions/checkout@v7
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.5'
+          extensions: pdo_sqlite, intl
+          coverage: none
+      - run: php tools/make_app.php ${{ matrix.app }}
+      - run: vendor/bin/phpunit
+        working-directory: apps/${{ matrix.app }}
+
+  wordpress:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - run: php tools/wordpress.php start
+      - run: php tools/wordpress.php check ch78-wordpress | tee result.txt
+      - run: '! grep WRONG result.txt'

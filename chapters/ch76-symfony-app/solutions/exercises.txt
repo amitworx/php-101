@@ -1,0 +1,18 @@
+1. On the class BookingDraft:
+   #[Assert\Callback]
+   public function notTooLong(ExecutionContextInterface $context): void
+   {
+       if ($this->startsAt !== null && $this->endsAt > $this->startsAt->modify('+4 hours')) {
+           $context->buildViolation('Four hours are enough.')->atPath('endsAt')->addViolation();
+       }
+   }
+
+2. In the query: $bookings->findBy(['owner' => $this->getUser()->getUserIdentifier()], ['startsAt' => 'ASC']).
+   Never load all of them and sort them out in the template.
+
+3. Log in with $this->logIn('office@example.com'). The token has to come from a page
+   that you've opened before: put the cancel button with {{ csrf_token('cancel') }} on the page from
+   exercise 2, and click it in the test with submitForm('Cancel').
+
+4. Symfony reads the JSON, fills the draft and checks all its rules, RoomIsFree included. If something's
+   wrong, it answers with a 422 and a list of problems, without a single line from you.

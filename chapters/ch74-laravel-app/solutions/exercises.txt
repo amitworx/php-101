@@ -1,0 +1,19 @@
+1. In the model:
+   public function reopen(): void { $this->status = TicketStatus::Open; $this->save(); }
+   In the policy:
+   public function reopen(User $user, Ticket $ticket): bool { return $ticket->user()->is($user); }
+   The route: Route::post('/{ticket}/reopen', ...), and Gate::authorize('reopen', $ticket) in the controller.
+
+2. $status = $request->validate(['status' => ['nullable', Rule::enum(TicketStatus::class)]])['status'] ?? null;
+   Ticket::visibleTo($request->user())->when($status, fn ($q) => $q->where('status', $status))...
+   Nonsense is refused by the rule with a 422.
+
+3. Run: php artisan make:notifications-table and php artisan migrate.
+   via() returns ['mail', 'database'], and there's a new method:
+   public function toArray(object $notifiable): array { return ['ticket_id' => $this->ticket->id]; }
+
+4. Ticket::where('status', 'open')
+       ->where('updated_at', '<', now()->subDays(30))
+       ->doesntHave('replies')
+       ->chunkById(200, fn ($tickets) => $tickets->each->close());
+   chunkById loads 200 at a time, so the memory stays small.

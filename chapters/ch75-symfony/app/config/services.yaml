@@ -1,0 +1,14 @@
+parameters:
+    app.rooms:
+        attic: { name: 'The Attic', seats: 4, screen: false }
+        garden: { name: 'The Garden Room', seats: 12, screen: true }
+        hall: { name: 'The Hall', seats: 60, screen: true }
+        library: { name: 'The Library', seats: 14, screen: false }
+
+services:
+    _defaults:
+        autowire: true
+        autoconfigure: true
+
+    App\:
+        resource: '../src/'

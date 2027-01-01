@@ -1,0 +1,15 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Rooms for {{ people }}{% endblock %}
+
+{% block body %}
+    <h1>Rooms for {{ people }} {{ people == 1 ? 'person' : 'people' }}</h1>
+    <ul>
+        {% for room in rooms %}
+            <li>{{ room.name }}, {{ room.seats }} seats{% if room.hasScreen %}, with a screen{% endif %}</li>
+        {% else %}
+            <li>Sorry, we have nothing that big.</li>
+        {% endfor %}
+    </ul>
+    <p><a href="{{ path('rooms', {people: 12, screen: 1}) }}">For 12 people with a screen</a></p>
+{% endblock %}

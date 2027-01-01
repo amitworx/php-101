@@ -1,0 +1,29 @@
+1. add_filter('open_today_text', fn (string $text, \OpenToday\Hours $hours): string =>
+       $hours->isOpenAt(current_datetime()) ? "$text Come in!" : $text, 10, 2);
+
+2. There's no check of the right, no nonce, and it's open to SQL injection. Better:
+   add_action('wp_ajax_delete_note', function (): void {
+       check_ajax_referer('delete_note');
+       if (!current_user_can('manage_options')) {
+           wp_send_json_error(status_code: 403);
+       }
+       global $wpdb;
+       $wpdb->delete($wpdb->prefix . 'notes', ['id' => absint($_POST['id'] ?? 0)], ['%d']);
+       wp_send_json_success();
+   });
+
+3. <?php
+   defined('WP_UNINSTALL_PLUGIN') || exit;
+   delete_option('open_today_hours');
+
+4. function weather(): array
+   {
+       $weather = get_transient('my_weather');
+       if (is_array($weather)) {
+           return $weather;
+       }
+       $answer = wp_remote_get('https://weather.example/today.json', ['timeout' => 3]);
+       $weather = is_wp_error($answer) ? [] : (array) json_decode(wp_remote_retrieve_body($answer), true);
+       set_transient('my_weather', $weather, HOUR_IN_SECONDS);
+       return $weather;
+   }

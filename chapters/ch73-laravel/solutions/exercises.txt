@@ -1,0 +1,26 @@
+1. Only config/tea.php. The pages, the form and the command follow by themselves.
+
+2. In the routes:
+   Route::get('/teas/{slug}/timer', [TeaController::class, 'timer'])->name('teas.timer');
+   In the controller:
+   public function timer(string $slug, TeaShelf $shelf): View
+   {
+       $tea = $shelf->find($slug) ?? abort(404);
+       return view('teas.timer', ['name' => $tea['name'], 'seconds' => $tea['minutes'] * 60]);
+   }
+   And a template resources/views/teas/timer.blade.php that prints {{ $seconds }}.
+
+3. #[Signature('tea:list')]
+   final class ListTeas extends Command
+   {
+       public function handle(TeaShelf $shelf): int
+       {
+           $this->table(['Name', 'Minutes'], array_map(
+               fn (array $tea): array => [$tea['name'], $tea['minutes']],
+               array_values($shelf->all()),
+           ));
+           return self::SUCCESS;
+       }
+   }
+
+4. $this->post('/brews', ['tea' => 'coffee', 'cups' => 2])->assertSessionHasErrors('tea');

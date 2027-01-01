@@ -1,0 +1,11 @@
+{
+    "$schema": "https://schemas.wp.org/trunk/block.json",
+    "apiVersion": 3,
+    "name": "open-today/status",
+    "title": "Open Today",
+    "category": "widgets",
+    "icon": "clock",
+    "description": "Shows whether the shop is open today.",
+    "textdomain": "open-today",
+    "editorScript": "file:./editor.js"
+}

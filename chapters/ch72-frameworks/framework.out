@@ -1,0 +1,4 @@
+200 Hello, visitor! {"X-Path":"/"}
+200 {"ok":true} {"Content-Type":"application/json","X-Path":"/api/status"}
+404 Not found {"X-Path":"/missing"}
+500 Something went wrong []

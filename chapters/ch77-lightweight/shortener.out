@@ -1,0 +1,8 @@
+POST /links
+  201 {"short":"/laRIr9t"}
+GET /laRIr9t
+  302 https://www.php.net/manual/en/
+GET /abcdefg
+  404 {"message":"404 Not Found"}
+POST /links
+  422 {"problem":"Only complete web addresses, please."}

@@ -1,0 +1,38 @@
+# Used by tools/wordpress.php. Only for learning: the passwords are not secret.
+name: php101-wordpress
+services:
+  db:
+    image: mariadb:11
+    environment: &db
+      MARIADB_DATABASE: wordpress
+      MARIADB_USER: book
+      MARIADB_PASSWORD: book
+      MARIADB_RANDOM_ROOT_PASSWORD: "1"
+    healthcheck:
+      test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
+      interval: 3s
+      retries: 30
+  wordpress:
+    image: wordpress:php8.4-apache
+    depends_on:
+      db: { condition: service_healthy }
+    ports: ["127.0.0.1:8091:80"]
+    environment: &wp
+      WORDPRESS_DB_HOST: db
+      WORDPRESS_DB_USER: book
+      WORDPRESS_DB_PASSWORD: book
+      WORDPRESS_DB_NAME: wordpress
+      WORDPRESS_DEBUG: "1"
+    volumes: &files
+      - site:/var/www/html
+      - ../chapters/ch78-wordpress/app/open-today:/var/www/html/wp-content/plugins/open-today
+      - ../chapters/ch97-project-wp-plugin/app/event-list:/var/www/html/wp-content/plugins/event-list
+      - ../chapters:/chapters:ro
+  wpcli:
+    image: wordpress:cli-php8.4
+    user: "33:33"
+    profiles: [cli]
+    environment: *wp
+    volumes: *files
+volumes:
+  site:
