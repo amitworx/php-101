@@ -1,0 +1,18 @@
+Shop Api (Shop\Tests\ShopApi)
+ ✔ Pages through the catalogue
+ ✔ We work out the price ourselves
+ ✔ If one product is missing nothing is reserved
+ ✔ The same key gives the same order
+ ✔ Goes on after the provider was down
+ ✔ A failed payment puts the goods back
+ ✔ The same event twice changes nothing
+ ✔ Refuses old and forged webhooks
+ ✔ Nobody sees the orders of others
+ ✔ Unpaid orders are cancelled in time
+ ✔ Refuses nonsense with data set #0
+ ✔ Refuses nonsense with data set #1
+ ✔ Refuses nonsense with data set #2
+ ✔ Refuses nonsense with data set #3
+ ✔ Refuses nonsense with data set #4
+
+OK (15 tests, 33 assertions)

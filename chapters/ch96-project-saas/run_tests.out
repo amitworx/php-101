@@ -1,0 +1,10 @@
+Tasklight (Tasklight\Tests\Tasklight)
+ ✔ Every query mentions the tenant
+ ✔ Tenants do not see each other not even through the cache
+ ✔ Only known addresses lead somewhere
+ ✔ The plan limits the projects
+ ✔ Old webhooks do not shorten the subscription
+ ✔ Jobs are repeated later and given up in the end
+ ✔ The audit log notices a removed entry
+
+OK (7 tests, 23 assertions)

@@ -1,0 +1,19 @@
+x-app: &app
+  image: registry.example/tasklight:${RELEASE:?Which release?}
+  restart: unless-stopped
+  env_file: [live.env]
+  logging: { driver: json-file, options: { max-size: 10m, max-file: "5" } }
+
+services:
+  web:
+    <<: *app
+    deploy: { replicas: 3 }
+  worker:
+    <<: *app
+    command: ["php", "bin/worker.php"]
+    stop_grace_period: 60s   # lets a running job finish
+    deploy: { replicas: 2 }
+  scheduler:
+    <<: *app
+    command: ["php", "bin/scheduler.php"]
+    deploy: { replicas: 1 }  # exactly one, or every reminder goes out twice

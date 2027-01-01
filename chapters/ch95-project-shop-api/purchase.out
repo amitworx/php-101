@@ -1,0 +1,16 @@
+GET /products?size=1
+  200 {"products":[{"price":249900,"available":true,"sku":"chair","name":"Chair"}],"next":"chair"}
+POST /orders
+  201 {"id":1,"status":"pending","total":79900,"payment_url":"https://pay.example/pay_c785551b78e8"}
+POST /orders
+  201 {"id":1,"status":"pending","total":79900,"payment_url":"https://pay.example/pay_c785551b78e8"}
+POST /orders
+  409 {"status":409,"detail":"We don't have 1 of \"lamp\"."}
+POST /webhooks/payments
+  400 {"status":400,"detail":"The signature is wrong."}
+POST /webhooks/payments
+  200 {"result":"paid"}
+POST /webhooks/payments
+  200 {"result":"already known"}
+GET /orders/1
+  200 {"id":1,"status":"paid","total":79900,"payment_url":"https://pay.example/pay_c785551b78e8"}

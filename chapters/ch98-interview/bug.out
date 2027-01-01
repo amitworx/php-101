@@ -1,0 +1,3 @@
+Ratings 5, null, 4: 4.5
+Ratings 5, 0, 4: 4.5 (expected: 3)
+No ratings: Division by zero

@@ -1,4 +1,4 @@
-/vendor/
+vendor/
 /apps/
 .phpunit.cache/
 .phpunit.result.cache

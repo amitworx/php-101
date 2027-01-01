@@ -35,4 +35,21 @@ jobs:
       - uses: actions/checkout@v7
       - run: php tools/wordpress.php start
       - run: php tools/wordpress.php check ch78-wordpress | tee result.txt
+      - run: php tools/wordpress.php check ch97-project-wp-plugin | tee -a result.txt
       - run: '! grep WRONG result.txt'
+      - run: grep -q "nothing stays behind" result.txt
+
+  plugin-style:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: chapters/ch97-project-wp-plugin/app/event-list
+    steps:
+      - uses: actions/checkout@v7
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.4'
+          coverage: none
+      - run: composer install --no-interaction
+      - run: composer lint

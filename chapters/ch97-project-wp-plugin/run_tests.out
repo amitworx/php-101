@@ -1,0 +1,9 @@
+Event Details (EventList\Tests\EventDetails)
+ ✔ Without an end it takes two hours
+ ✔ Says which field is wrong with data set #0
+ ✔ Says which field is wrong with data set #1
+ ✔ Says which field is wrong with data set #2
+ ✔ Says which field is wrong with data set #3
+ ✔ Says which field is wrong with data set #4
+
+OK (6 tests, 7 assertions)
