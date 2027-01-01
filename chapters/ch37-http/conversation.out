@@ -1,0 +1,11 @@
+>>> We say:
+GET /hello.php?name=Asha HTTP/1.1
+Host: localhost
+Accept: text/html
+Connection: close
+
+<<< The server says:
+HTTP/1.1 200 OK
+Content-type: text/html; charset=UTF-8
+
+<h1>Hello Asha!</h1>

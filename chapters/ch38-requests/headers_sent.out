@@ -1,0 +1,3 @@
+Hello!
+
+Warning: Cannot modify header information - headers already sent in too_late.php on line 9

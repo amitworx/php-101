@@ -1,0 +1,10 @@
+timer: start
+guard: checking
+handler: working
+timer: stop
+200 Here is /products
+
+timer: start
+guard: checking
+timer: stop
+403 Go away

@@ -1,0 +1,6 @@
+/product.php?id=1
+  200: Lamp
+/product.php?id=99
+  404: There's no such product.
+/product.php?id=lamp
+  400: The id must be a number.

@@ -1,0 +1,5 @@
+shop=(a random number); path=/; HttpOnly; SameSite=Lax
+This is visit number 1.
+This is visit number 2.
+This is visit number 3.
+Without the cookie: This is visit number 1.

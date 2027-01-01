@@ -1,0 +1,7 @@
+dot.png        201 /photo.php?name=(random).png
+../../evil.php 201 /photo.php?name=(random).png
+cat.png        422 Please send a JPEG or PNG photo.
+big.png        422 This photo is too large.
+
+image/png, 70 bytes
+404

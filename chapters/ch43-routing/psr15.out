@@ -1,0 +1,11 @@
+GET /hello/Asha
+  200 Hello Asha!
+GET /nowhere
+  404 This page doesn't exist.
+POST /hello/Asha
+  405 This address works only with GET.
+GET /crash
+  500 Something went wrong on our side. Please mention the number (id).
+
+Referrer-Policy: same-origin
+In our log: [(id)] LogicException: The password is "swordfish".

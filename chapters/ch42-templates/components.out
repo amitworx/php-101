@@ -1,0 +1,4 @@
+<span class="price">₹799.00</span>
+<span class="price"><s aria-label="Old price">₹799.00</s> ₹699.00</span>
+<div class="notice notice-info" role="status">Saved &amp; sent!</div>
+<div class="notice notice-error" role="alert">The card was declined.</div>

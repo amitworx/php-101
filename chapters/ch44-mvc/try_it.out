@@ -1,0 +1,12 @@
+Without a token: 403
+Without a text:  422
+All fine:        303
+
+<article>
+  <h2>Asha</h2>
+  <p>Lovely view!<br />
+The &lt;soup&gt; is great, too.</p>
+  <time>(today)</time>
+</article>
+</main>
+</html>

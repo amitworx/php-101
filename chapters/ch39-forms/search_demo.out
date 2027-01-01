@@ -1,0 +1,14 @@
+<form action="/search.php">
+  <label for="q">Search for books</label>
+  <input type="search" id="q" name="q" value="river">
+  <button>Search</button>
+</form>
+<p>2 results for "river"</p>
+<ul>
+  <li>River Songs</li>
+  <li>The River at Night</li>
+</ul>
+
+<p>0 results for "&quot;&gt;&lt;script&gt;alert(1)&lt;/script&gt;"</p>
+<ul>
+</ul>

@@ -1,0 +1,11 @@
+HTTP/1.1 200 OK
+Vary: Accept
+Content-type: text/html; charset=UTF-8
+
+<h1>Lamp</h1><p>799 rupees</p>
+
+HTTP/1.1 200 OK
+Vary: Accept
+Content-Type: application/json
+
+{"name":"Lamp","price":799}

@@ -1,0 +1,8 @@
+scheme   https
+host     shop.example
+port     8443
+path     /lamps/desk%20lamp
+query    color=red&size=m
+fragment reviews
+color is red, and the path means "/lamps/desk lamp"
+https://shop.example/search?q=salt+%26+pepper&page=2

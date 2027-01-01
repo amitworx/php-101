@@ -1,0 +1,9 @@
+HTTP/1.1 200 OK
+Content-Type: application/json
+
+{"received":{"name":"Lamp","price":799},"post":[]}
+
+HTTP/1.1 400 Bad Request
+Content-Type: application/json
+
+{"error":"This isn't valid JSON."}

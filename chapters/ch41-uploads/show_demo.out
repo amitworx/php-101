@@ -1,0 +1,9 @@
+Array
+(
+    [name] => holiday.jpg
+    [full_path] => holiday.jpg
+    [type] => image/jpeg
+    [tmp_name] => (a temporary file)
+    [error] => 0
+    [size] => 20
+)

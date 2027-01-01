@@ -1,0 +1,9 @@
+bool(true)
+string(9) "Asha Nair"
+Array
+(
+    [name] => Please tell us your name.
+    [email] => This email address looks incomplete. Example: asha@example.com
+    [topic] => Please choose a topic.
+    [message] => Please write at least 10 characters.
+)

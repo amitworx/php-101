@@ -1,0 +1,13 @@
+Method:  GET
+Path:    /inspect.php
+GET:     {"page":"2","tags":["red","new"]}
+POST:    []
+Cookies: {"theme":"dark"}
+Browser: unknown
+
+Method:  POST
+Path:    /inspect.php
+GET:     {"page":"2"}
+POST:    {"name":"Asha","age":"31"}
+Cookies: {"theme":"dark"}
+Browser: BookBrowser/1.0

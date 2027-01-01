@@ -1,0 +1,12 @@
+HTTP/1.1 200 OK
+Content-Type: text/plain; charset=UTF-8
+Cache-Control: no-cache
+ETag: "3db63c726e70c3e4"
+
+Lamp: 799
+Desk: 4500
+
+HTTP/1.1 304 Not Modified
+Content-Type: text/plain; charset=UTF-8
+Cache-Control: no-cache
+ETag: "3db63c726e70c3e4"

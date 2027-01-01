@@ -1,0 +1,14 @@
+{% extends 'layout.html.twig' %}
+
+{% block title %}Products{% endblock %}
+
+{% block content %}
+<h1>Our products</h1>
+<ul>
+{% for product in products %}
+  <li>{{ product.name }}: {{ product.price|number_format }} rupees</li>
+{% else %}
+  <li>Nothing here yet.</li>
+{% endfor %}
+</ul>
+{% endblock %}

@@ -1,0 +1,6 @@
+GET / => Welcome!
+GET /products/17 => Product number 17
+GET /products/lamp => Nothing at /products/lamp.
+POST /products => A new product
+GET /products => This address works only with POST.
+GET /authors/Mira%20Sen/books => Books by Mira Sen
