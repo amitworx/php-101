@@ -1,0 +1,4 @@
+string(16) "asha@example.com"
+bool(false)
+string(25) "https://example.com/a?b=1"
+bool(true)

@@ -1,0 +1,4 @@
+"AB-1234" ok
+"AB-12345" wrong
+"xx AB-1234 xx" wrong
+"AB-1234\n" wrong

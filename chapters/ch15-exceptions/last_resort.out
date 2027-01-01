@@ -1,0 +1,4 @@
+Loading your orders...
+[log] 3e010a RuntimeException: Could not connect to database "shop" as user "admin"
+Something went wrong on our side. Please try again later.
+If you write to us, mention the number 3e010a.

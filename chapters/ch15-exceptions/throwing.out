@@ -1,0 +1,7 @@
+300
+
+Fatal error: Uncaught RuntimeException: You asked for 900, but there's only 500. in throwing.php:8
+Stack trace:
+#0 throwing.php(15): withdraw()
+#1 {main}
+  thrown in throwing.php on line 8

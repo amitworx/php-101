@@ -1,4 +1,4 @@
 Tara Books has 45 seats left
 Tax on 500: 90
 
-Warning: Constant SEATS already defined, this will be an error in PHP 9 in constants.php on line 11
+Warning: Constant SEATS already defined, this will be an error in PHP 9 in constants.php on line 12

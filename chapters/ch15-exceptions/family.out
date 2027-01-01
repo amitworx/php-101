@@ -1,0 +1,4 @@
+bad input: Syntax error near location 1:2
+a problem: disk full
+a mistake in the code: Division by zero
+a mistake in the code: strlen() expects exactly 1 argument, 0 given

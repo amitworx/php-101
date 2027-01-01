@@ -1,0 +1,5 @@
+{"ok": true} is fine
+{'ok': true} => Syntax error near location 1:2
+{"ok": true,} => Syntax error near location 1:13
+(empty) => Syntax error
+bool(true)
