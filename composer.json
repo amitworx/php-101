@@ -1,6 +1,6 @@
 {
     "name": "amitworx/php-101",
-    "description": "Code examples for the book Modern PHP: From Beginner to Advanced",
+    "description": "Code examples for the book Web Development Using Modern PHP: From Beginner to Advanced",
     "type": "project",
     "license": "MIT",
     "require": {

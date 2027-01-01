@@ -1,7 +1,7 @@
-# Modern PHP: code examples
+# Web Development Using Modern PHP: code examples
 
 Runnable examples, projects and exercise solutions for the book
-*Modern PHP: From Beginner to Advanced, One Small Step at a Time* by Amit Sharma.
+*Web Development Using Modern PHP: From Beginner to Advanced, One Small Step at a Time* by Amit Sharma.
 
 ## Quick start
 
