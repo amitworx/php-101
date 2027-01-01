@@ -1,0 +1,4 @@
+(nothing so far)
+DEBUG: Basket loaded {"products":3}
+INFO: Voucher used {"code":"WINTER"}
+ERROR: Payment failed {"order":7}

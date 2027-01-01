@@ -1,0 +1,5 @@
+POST /orders           ##################### 1050 ms
+  load basket          # 50 ms
+  pay                   ################## 920 ms
+    HTTP bank           ################## 900 ms
+  save order                              # 80 ms

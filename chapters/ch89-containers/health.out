@@ -1,0 +1,2 @@
+200 {"database":"ok","disk":"ok"}
+503 {"database":"failed"}

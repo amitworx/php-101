@@ -1,0 +1,2 @@
+3 x deprecations.php:24 Creation of dynamic property OldCustomer::$nickname is deprecated
+1 x deprecations.php:26 Function getName() is deprecated since 3.2, use fullName() instead

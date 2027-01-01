@@ -1,0 +1,5 @@
+Our file: fine
+A careless server:
+  display_errors is on: visitors see your errors
+  session.cookie_secure is off
+  upload_max_filesize is larger than post_max_size

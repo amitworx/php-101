@@ -1,0 +1,3 @@
+Ready in prod, mail port 587
+Not starting: These settings are missing: DATABASE_URL, APP_KEY
+Not starting: APP_ENV can't be "production".

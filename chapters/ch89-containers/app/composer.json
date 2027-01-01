@@ -1,0 +1,13 @@
+{
+    "name": "book/hello",
+    "description": "A tiny application to pack into a container",
+    "type": "project",
+    "license": "MIT",
+    "require": {
+        "php": ">=8.4",
+        "psr/log": "^3.0"
+    },
+    "config": {
+        "sort-packages": true
+    }
+}

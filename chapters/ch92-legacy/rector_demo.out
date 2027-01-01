@@ -1,0 +1,15 @@
+<?php
+
+class Customer
+{
+    public function __construct(
+        private readonly string $name,
+        ?Address $address = null,
+    ) {
+    }
+
+    public function isVip()
+    {
+        return str_starts_with($this->name, 'VIP');
+    }
+}

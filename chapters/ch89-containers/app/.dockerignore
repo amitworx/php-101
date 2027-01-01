@@ -1,0 +1,7 @@
+.git
+.env*
+vendor
+var
+tests
+docker-compose*.yml
+compose*.yaml

@@ -1,0 +1,40 @@
+name: Release
+
+on:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: shivammathur/setup-php@v2
+        with: { php-version: '8.5', coverage: none }
+      - run: composer install --no-dev --classmap-authoritative --no-interaction
+      - run: echo "$GITHUB_SHA" > RELEASE
+      - run: tar --exclude=.git --exclude=tests --exclude='.env*' -czf "/tmp/shop.tar.gz" .
+      - uses: actions/upload-artifact@v4
+        with: { name: shop, path: /tmp/shop.tar.gz }
+
+  live:
+    needs: build
+    runs-on: ubuntu-latest
+    environment: production   # waits here until a person agrees
+    concurrency: production   # never two releases at once
+    steps:
+      - uses: actions/download-artifact@v4
+        with: { name: shop }
+      - name: Copy and switch over
+        env:
+          SSH_KEY: ${{ secrets.DEPLOY_KEY }}
+          KNOWN_HOSTS: ${{ secrets.KNOWN_HOSTS }}
+        run: |
+          install -m 700 -d ~/.ssh
+          printf '%s\n' "$SSH_KEY" > ~/.ssh/id_ed25519 && chmod 600 ~/.ssh/id_ed25519
+          printf '%s\n' "$KNOWN_HOSTS" > ~/.ssh/known_hosts
+          scp shop.tar.gz deploy@shop.example:/var/www/shop/incoming/
+          ssh deploy@shop.example /var/www/shop/release.sh "$GITHUB_SHA"

@@ -1,0 +1,3 @@
+{"time":"2027-01-15T10:00:00Z","level":"info","message":"Order placed","release":"3f9ac21","request":"a1b2c3","order":7,"total":79900}
+{"time":"2027-01-15T10:00:00Z","level":"warning","message":"Login failed","release":"3f9ac21","request":"a1b2c3","user":12,"password":"***"}
+{"time":"2027-01-15T10:00:00Z","level":"error","message":"Payment failed","release":"3f9ac21","request":"a1b2c3","order":7,"exception":"RuntimeException: Timeout after 3 s (logs.php:17)"}
