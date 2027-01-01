@@ -1,0 +1,22 @@
+> expenses add 249.50 food Lunch --on=2027-01-12
+Noted: 249.50 for Lunch
+
+> expenses add much food Dinner
+
+ [ERROR] "much" is not an amount. Write it like 249.50.
+
+> expenses import bank.csv
+5 added, 0 already known
+  Line 5: "31/02/2027" is not a date.
+  Line 7: "12O.00" is not an amount. Write it like 249.50.
+
+> expenses import bank.csv
+0 added, 5 already known
+  Line 5: "31/02/2027" is not a date.
+  Line 7: "12O.00" is not an amount. Write it like 249.50.
+
+> expenses report 2027-01
+home        18,000.00  ####################### 89%
+food         1,730.00  ### 9%
+transport      500.00  # 2%
+total       20,230.00

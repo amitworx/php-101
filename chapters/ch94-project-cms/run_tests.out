@@ -1,0 +1,8 @@
+Cms
+ ✔ The whole way of an article
+ ✔ Visitors cannot write
+ ✔ A form without the token is refused
+ ✔ After five wrong passwords nobody gets in
+ ✔ Pictures are checked by their content
+
+OK (5 tests, 21 assertions)

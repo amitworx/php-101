@@ -1,0 +1,15 @@
+Expenses (Expenses\Tests\Expenses)
+ ✔ Reads amounts with data set #0
+ ✔ Reads amounts with data set #1
+ ✔ Reads amounts with data set #2
+ ✔ Refuses other amounts with data set #0
+ ✔ Refuses other amounts with data set #1
+ ✔ Refuses other amounts with data set #2
+ ✔ Refuses other amounts with data set #3
+ ✔ There is no 31 february
+ ✔ Importing twice adds nothing
+ ✔ A month ends before the next one begins
+ ✔ Report with data set "nothing at all"
+ ✔ Report with data set "the largest first"
+
+OK (12 tests, 17 assertions)
