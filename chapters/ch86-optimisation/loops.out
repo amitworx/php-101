@@ -1,0 +1,4 @@
+in_array in a loop            74.1 ms
+isset with keys                1.4 ms
+array_merge in a loop         20.4 ms
+array_merge once               0.1 ms

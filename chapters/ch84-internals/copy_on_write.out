@@ -1,0 +1,4 @@
+One array:          10.5 MB
+After $b = $a:      10.5 MB
+After changing $b:  20.5 MB
+After unset($b):    10.5 MB

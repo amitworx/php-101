@@ -1,0 +1,3 @@
+one by one                          6711 ms
+one by one, in one transaction       703 ms
+500 rows per INSERT                   22 ms

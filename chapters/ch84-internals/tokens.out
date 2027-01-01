@@ -1,0 +1,6 @@
+T_VARIABLE  $sum
+=           =
+T_LNUMBER   2
++           +
+T_LNUMBER   3
+;           ;

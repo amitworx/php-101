@@ -1,0 +1,4 @@
+numbers in a list                     4.0 MB for 100000
+small arrays with two keys           39.9 MB for 100000
+objects with two properties          12.6 MB for 100000
+numbers in a SplFixedArray            1.5 MB for 100000

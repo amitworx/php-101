@@ -1,0 +1,6 @@
+Without JIT
+  calculate    35 ms
+  webPage      85 ms
+With JIT
+  calculate    11 ms
+  webPage      83 ms
