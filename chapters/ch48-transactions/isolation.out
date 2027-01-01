@@ -1,0 +1,5 @@
+Asha isn't finished. She sees 1, and Ben sees 5.
+Asha has committed. Ben sees 1.
+
+READ COMMITTED: first 1, then 11
+REPEATABLE READ: first 11, then 11

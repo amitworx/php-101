@@ -1,0 +1,5 @@
+First run:  3 migrations
+Second run: 0 migrations
+Customers:  id, name, email, phone
+Taken back: 20270112_1030_add_phone_to_customers, 20270106_1400_create_orders, 20270105_0900_create_customers
+Customers:  (the table is gone)

@@ -1,0 +1,4 @@
+A function around the column  Seq Scan
+The same as a range           by_date
+Nearly all rows               Seq Scan
+Only the open ones            only_open

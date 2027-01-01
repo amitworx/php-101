@@ -1,0 +1,10 @@
+id | name | price | color
+---+------+-------+------
+1  | Lamp | 799   | red
+2  | Desk | 4500  | oak
+3  | Mug  | 250   | NULL
+
+name | price
+-----+------
+Mug  | 250
+Lamp | 799

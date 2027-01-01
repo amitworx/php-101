@@ -1,0 +1,3 @@
+slow            21 queries, customer 7 has 107
+withJoin         1 queries, customer 7 has 107
+withTwoQueries   2 queries, customer 7 has 107

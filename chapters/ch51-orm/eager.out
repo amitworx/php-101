@@ -1,0 +1,4 @@
+Lazy:  11 queries
+Eager: 2 queries
+Count: 1 query
+Attempted to lazy load [orders] on model [Customer] but lazy loading is disabled.

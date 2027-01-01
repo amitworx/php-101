@@ -1,0 +1,3 @@
+SCAN orders + USE TEMP B-TREE FOR ORDER BY
+SEARCH orders USING INDEX orders_by_customer (customer_id=?)
+SCAN orders

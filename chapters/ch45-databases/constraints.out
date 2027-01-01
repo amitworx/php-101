@@ -1,0 +1,8 @@
+It worked.
+SQLSTATE[23000]: Integrity constraint violation: 19 UNIQUE constraint failed: customers.email
+SQLSTATE[23000]: Integrity constraint violation: 19 CHECK constraint failed: age >= 18
+SQLSTATE[23000]: Integrity constraint violation: 19 NOT NULL constraint failed: customers.email
+
+id | email            | city    | age
+---+------------------+---------+----
+1  | asha@example.com | unknown | 31

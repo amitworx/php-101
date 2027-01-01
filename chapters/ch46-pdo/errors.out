@@ -1,0 +1,2 @@
+asha@example.com is already registered.
+SQLSTATE[23000]: Integrity constraint violation: 19 UNIQUE constraint failed: users.email

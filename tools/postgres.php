@@ -14,9 +14,13 @@ function postgres(): PDO
         PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC,
     ]);
     $pdo = $connect();
+    if ($schema === null && getenv('PHP101_SCHEMA')) {
+        $schema = getenv('PHP101_SCHEMA'); // started by another example
+    }
     if ($schema === null) {
         $schema = 'demo_' . bin2hex(random_bytes(6));
         $pdo->exec("CREATE SCHEMA $schema");
+        putenv("PHP101_SCHEMA=$schema");
         register_shutdown_function(function () use ($connect, $schema): void {
             $connect()->exec("SET client_min_messages = warning; DROP SCHEMA $schema CASCADE");
         });

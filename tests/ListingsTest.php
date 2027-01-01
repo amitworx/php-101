@@ -40,7 +40,14 @@ final class ListingsTest extends TestCase
         if (str_contains($path, '/solutions/')) {
             self::assertStringEndsWith("All checks passed.\n", $output);
         } elseif (ListingRunner::varies($path)) {
-            self::assertSame(0, $exit, $output);
+            $recorded = (string) file_get_contents(ListingRunner::ROOT . '/chapters/' . substr($path, 0, -4) . '.out');
+            if (str_contains($recorded, 'Fatal error: ')) {
+                // This listing shows an error on purpose, so it has to fail here as well.
+                self::assertSame(255, $exit);
+                self::assertStringContainsString('Fatal error: ', $output);
+            } else {
+                self::assertSame(0, $exit, $output);
+            }
         } else {
             self::assertStringEqualsFile(ListingRunner::ROOT . '/chapters/' . substr($path, 0, -4) . '.out', $output);
         }

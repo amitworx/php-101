@@ -1,0 +1,8 @@
+{"id":2,"name":"Desk","price":4500}
+bool(false)
+Lamp, Desk, Mug
+{"Lamp":799,"Desk":4500,"Mug":250}
+Lamp costs 799
+- Mug
+- Lamp
+- Desk
